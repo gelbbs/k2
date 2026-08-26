@@ -1,1 +1,1 @@
-https://gelbbs.github.io/k1/
+https://gelbbs.github.io/k2/
