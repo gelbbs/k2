@@ -10,124 +10,133 @@
 
 <body>
     <header class="header">
-        <ul class="header__list">
-            <li class="header__container header__container1">
-                <input type="checkbox" id="burger__checkbox" class="burger__checkbox">
-                <label for="burger__checkbox">
-                        <img class="button__img button__img_burger" src="icons\burger.svg" alt="Бургер меню">
-                </label>
-                <nav class="burger">
-                    <header class="burger__header">
-                        <ul class="header__icon-list">
-                            <li class="header__icon-list-item">
-                                <button class="burger__button button">
-                                    <label for="burger__checkbox">
-                                        <img class="button__img button__img_cross" src="icons\burger_cross.svg" alt="Поиск" >
-                                    </label>
-                                </button>
-                            </li>
-                            <li class="header__icon-list-item">
-                                <button class="burger__button button">
-                                    <img class="button__img button__img_logo" src="logo\logo.svg" alt="Лого" >
-                                </button>
-                            </li>
-                            <li class="header__icon-list-item">
-                                <button class="burger__button button">
-                                    <img class="button__img button__img_search" src="icons\search.svg" alt="Поиск" >
-                                </button>
-                            </li>
-                        </ul>
-                    </header>
-                    <ul class="burger__list">
-                        <li class="burger__list-item burger__list-item_active">
-                            <a href="#">Ремонт техники</a>
-                        </li>
-                        <li class="burger__list-item">
-                            <a href="#">Услуги и сервисы</a>
-                        </li>
-                        <li class="burger__list-item">
-                            <a href="#">Корпоративным клиентам</a>
-                        </li>
-
-                        <li class="burger__list-item">
-                            <a href="#">Продавцам техники</a>
-                        </li>
-                        <li class="burger__list-item">
-                            <a href="#">Партнерам</a>
-                        </li>
-                        <li class="burger__list-item">
-                            <a href="#">Производителям</a>
-                        </li>
-                        <li class="burger__list-item">
-                            <a href="#">Наши сервисные центры</a>
-                        </li>
-                        <li class="burger__list-item">
-                            <a href="#">Контакты</a>
-                        </li>
-                    </ul>
-                    <footer class="burger__footer">
-                        <ul class="footer__icon-list">
-                            <li class="footer__icon-list-item">
-                                <button class="button burger__button">
-                                    <img src="icons\call.svg" alt="" class="button__img">
-                                </button>
-                            </li>
-                            <li class="footer__icon-list-item">
-                                <button class="button burger__button">
-                                    <img src="icons\chat.svg" alt="" class="button__img">
-                                </button>
-                            </li>
-                            <li class="footer__icon-list-item">
-                                <button class="button burger__button">
-                                    <img src="icons\profile.svg" alt="" class="button__img">
-                                </button>
-                            </li>
-                        </ul>
-                        <div class="burger__contacts">
-                            <span class="burger__mail">
-                                mail@cps.com
-                            </span>
-                            <span class="burger__number">
-                                8 800 890 8900
-                            </span>
-                        </div>
-                        <div class="burger__lang-changer">
-                            <button class="button button__lang button__lang_active">
-                                RU
-                            </button>
-                            <button class="button button__lang ">
-                                EN
-                            </button>
-                            <button class="button button__lang">
-                                CH
-                            </button>
-                        </div>
-                    </footer>
-                </nav>
-                <button class="header__button header__button_logo">
-                    <img class="button__img button__img_logo" src="logo\logo.svg" alt="Лого копмании. Буквы латиницей CPS с частичной обводкой в левом верхнем и правом  нижнем углу">
-                </button>
-            </li>
-            <li class="header__container header__container2">
-                <button class="header__button header__button_call tablet button">
-                    <img class="button__img button__img_call" src="icons\call.svg" alt="Звонок" >
-                </button>
-                <button class="header__button header__button_chat tablet button">
-                    <img class="button__img button__img_chat" src="icons\chat.svg" alt="Чат">
-                </button>
-                <button class="header__button header__button_profile tablet button">
-                    <img class="button__img button__img_profile" src="icons\profile.svg" alt="Профиль">
-                </button>
-                <button class="header__button header__button_settings button">
-                    <img class="button__img button__img_settings" src="icons\repair.svg" alt="Настройки">
-                </button>
-                <button class="header__button header__button_chekstatus button">
-                    <img class="button__img button__img_checkstatus" src="icons\checkstatus.svg" alt="Проверка статуса">
-                </button>
-            </li>
-        </ul>
+        <div class="header__container header__container1">
+            <input type="checkbox" id="burger__checkbox" class="burger__checkbox">
+            <!-- Это реализация анимации. Я знаю, что лучше кнопка, чем инпут. Но я не знаю, как анимировать без js иначе -->
+            <label for="burger__checkbox">
+                    <img class="button__img button__img_burger" src="icons\burger.svg" alt="Бургер меню">
+            </label>
+            <button class="header__button header__button_logo">
+                <img class="button__img button__img_logo" src="logo\logo.svg" alt="Лого копмании. Буквы латиницей CPS с частичной обводкой в левом верхнем и правом  нижнем углу">
+            </button>
+        </div>
+        <div class="header__container header__container2">
+            <button class="header__button header__button_call tablet button">
+                <img class="button__img button__img_call" src="icons\call.svg" alt="Звонок" >
+            </button>
+            <button class="header__button header__button_chat tablet button">
+                <img class="button__img button__img_chat" src="icons\chat.svg" alt="Чат">
+            </button>
+            <button class="header__button header__button_profile tablet button">
+                <img class="button__img button__img_profile" src="icons\profile.svg" alt="Профиль">
+            </button>
+            <button class="header__button header__button_settings button">
+                <img class="button__img button__img_settings" src="icons\repair.svg" alt="Настройки">
+            </button>
+            <button class="header__button header__button_chekstatus button">
+                <img class="button__img button__img_checkstatus" src="icons\checkstatus.svg" alt="Проверка статуса">
+            </button>
+        </div>
     </header>
+    <aside class="burger">
+        <header class="burger__header">
+            <ul class="header__icon-list">
+                <li class="header__icon-list-item">
+                    <button class="burger__button button">
+                        <label for="burger__checkbox">
+                            <img class="button__img button__img_cross" src="icons\burger_cross.svg" alt="Поиск" >
+                        </label>
+                    </button>
+                </li>
+                <li class="header__icon-list-item">
+                    <button class="burger__button button">
+                        <img class="button__img button__img_logo" src="logo\logo.svg" alt="Лого" >
+                    </button>
+                </li>
+                <li class="header__icon-list-item">
+                    <button class="burger__button button">
+                        <img class="button__img button__img_search" src="icons\search.svg" alt="Поиск" >
+                    </button>
+                </li>
+            </ul>
+        </header>
+        <nav class='burger__menu'>
+            <ul class="burger__list">
+                <li class="burger__list-item burger__list-item_active">
+                    <a href="#">Ремонт техники</a>
+                </li>
+                <li class="burger__list-item">
+                    <a href="#">Услуги и сервисы</a>
+                </li>
+                <li class="burger__list-item">
+                    <a href="#">Корпоративным клиентам</a>
+                </li>
 
+                <li class="burger__list-item">
+                    <a href="#">Продавцам техники</a>
+                </li>
+                <li class="burger__list-item">
+                    <a href="#">Партнерам</a>
+                </li>
+                <li class="burger__list-item">
+                    <a href="#">Производителям</a>
+                </li>
+                <li class="burger__list-item">
+                    <a href="#">Наши сервисные центры</a>
+                </li>
+                <li class="burger__list-item">
+                    <a href="#">Контакты</a>
+                </li>
+            </ul>        
+        </nav>
+        <footer class="burger__footer">
+            <ul class="footer__icon-list">
+                <li class="footer__icon-list-item">
+                    <button class="button burger__button">
+                        <img src="icons\call.svg" alt="" class="button__img">
+                    </button>
+                </li>
+                <li class="footer__icon-list-item">
+                    <button class="button burger__button">
+                        <img src="icons\chat.svg" alt="" class="button__img">
+                    </button>
+                </li>
+                <li class="footer__icon-list-item">
+                    <button class="button burger__button">
+                        <img src="icons\profile.svg" alt="" class="button__img">
+                    </button>
+                </li>
+            </ul>
+            <div class="burger__contacts">
+                <address>
+                    <a href="mailto:mail@cps.com" class="burger__mail">
+                    mail@cps.com
+                    </a>
+                </address>
+                
+                <a href="tel:+78008908900" class="burger__number">
+                    8 800 890 8900
+                </a>
+            </div>
+            <ul class="burger__lang-changer">
+                <li>
+                    <button class="button button__lang button__lang_active">
+                RU
+                    </button>
+                </li>
+                <li>
+                    <button class="button button__lang">
+                EN
+                    </button>
+                </li>
+                <li>
+                    <button class="button button__lang">
+                CH
+                    </button>
+                </li>
+            </ul>
+        </footer>
+    </aside>
     <article class="title">
         <h1 class="title__text">Услуги и сервисы</h1>
         <div class="title__container1">
